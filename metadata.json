@@ -1,0 +1,5 @@
+{
+  "name": "Metroidvania GDD Generator",
+  "description": "An application that uses AI to generate and allow editing of all the necessary resources for a Metroidvania-style game, designed for implementation in Godot.",
+  "requestFramePermissions": []
+}
